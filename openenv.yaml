@@ -1,0 +1,32 @@
+spec_version: 1
+name: my_env
+type: space
+runtime: fastapi
+app: server.app:app
+port: 8000
+
+tasks:
+  - id: task_1_permissions
+    grader:
+      type: exact_match
+      answer: "flag{perms_fixed}"
+  - id: task_2_service
+    grader:
+      type: exact_match
+      answer: "flag{nginx_restored}"
+  - id: task_3_nginx_config
+    grader:
+      type: exact_match
+      answer: "flag{config_fixed}"
+  - id: task_4_port_conflict
+    grader:
+      type: exact_match
+      answer: "flag{port_freed}"
+  - id: task_5_disk_pressure
+    grader:
+      type: exact_match
+      answer: "flag{disk_cleared}"
+  - id: task_6_dns_poisoning
+    grader:
+      type: exact_match
+      answer: "flag{dns_fixed}"
